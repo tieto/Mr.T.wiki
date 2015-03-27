@@ -2,3 +2,6 @@ Welcome to the Mr.T wiki!
 
 For Project document, please check
 [Google Drive](https://drive.google.com/drive/#folders/0B0O407IurfFofnpiUnpqRUpLYnhodmJFXzJqWTFHekVTQTNXT0prNy1WWDZnX2pqdmVlTGs) 
+
+AndroidAnnoations reference:
+https://github.com/excilys/androidannotations/wiki/AvailableAnnotations
