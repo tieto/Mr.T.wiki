@@ -6,3 +6,8 @@ For Project document, please check
 AndroidAnnoations reference:
 <br>http://androidannotations.org/</br>
 <br>https://github.com/excilys/androidannotations/wiki/AvailableAnnotations</br>
+
+Things to share:
+<br>Good to use "include" to re-use custom views.</br>
+<br>Please refer to fragment_disk_space_store.xml and fragment_disk_space_system.xml</br>
+
