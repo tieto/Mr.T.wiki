@@ -7,7 +7,4 @@ AndroidAnnoations reference:
 <br>http://androidannotations.org/</br>
 <br>https://github.com/excilys/androidannotations/wiki/AvailableAnnotations</br>
 
-Things to share:
-<br>Good to use "include" feature to design common UI,then team could benefit to re-use.</br>
-<br>Please refer to fragment_disk_store_space.xml and fragment_disk_system_space.xml</br>
 
