@@ -8,6 +8,6 @@ AndroidAnnoations reference:
 <br>https://github.com/excilys/androidannotations/wiki/AvailableAnnotations</br>
 
 Things to share:
-<br>Good to use "include" to re-use custom views.</br>
-<br>Please refer to fragment_disk_space_store.xml and fragment_disk_space_system.xml</br>
+<br>Good to use "include" feature to design common UI, team could benifit to re-use.</br>
+<br>Please refer to fragment_disk_store_space.xml and fragment_disk_system_space.xml</br>
 
