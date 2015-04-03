@@ -3,6 +3,10 @@ Welcome to the Mr.T wiki!
 For Project document, please check
 [Google Drive](https://drive.google.com/drive/#folders/0B0O407IurfFofnpiUnpqRUpLYnhodmJFXzJqWTFHekVTQTNXT0prNy1WWDZnX2pqdmVlTGs) 
 
+Please record your issues under issues page.
+
+Please share your thought under sharing page.
+
 AndroidAnnoations reference:
 <br>http://androidannotations.org/</br>
 <br>https://github.com/excilys/androidannotations/wiki/AvailableAnnotations</br>
