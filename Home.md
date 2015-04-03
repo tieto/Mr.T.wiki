@@ -3,9 +3,9 @@ Welcome to the Mr.T wiki!
 For Project document, please check
 [Google Drive](https://drive.google.com/drive/#folders/0B0O407IurfFofnpiUnpqRUpLYnhodmJFXzJqWTFHekVTQTNXT0prNy1WWDZnX2pqdmVlTGs) 
 
-Please record your issues under issues page.
+Please record your issues under Issues page.
 
-Please share your thought under sharing page.
+Please share your thought under Sharing page.
 
 AndroidAnnoations reference:
 <br>http://androidannotations.org/</br>
