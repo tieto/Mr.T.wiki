@@ -7,6 +7,9 @@ Please record your issues under Issues page.
 
 Please share your thought under Sharing page.
 
+SSH Configuration:
+https://help.github.com/articles/generating-ssh-keys/
+
 AndroidAnnoations reference:
 <br>http://androidannotations.org/</br>
 <br>https://github.com/excilys/androidannotations/wiki/AvailableAnnotations</br>
