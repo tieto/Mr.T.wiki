@@ -13,8 +13,8 @@
 One Android image including customized-features in frameworks, which are ENABLE/DISABLE by system management (Mr.T) application.
 
 ###Members###
-Wang Bo
-Yu Junyao
-Zhou Jinpei
+Wang Bo<br>
+Yu Junyao<br>
+Zhou Jinpei<br>
 
 [MORE DETIAL](https://docs.google.com/presentation/d/1So1cp2rc7HWP0E-aQ4ifnbGlAx3FmFFcwydwP2FfS9U/edit#slide=id.g31ccb782d_0_12)
