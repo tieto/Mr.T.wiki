@@ -1,3 +1,4 @@
+W23.2 ZJP/Continue to build SDK.<br>
 W23.2 WAB/Continue to setup git server<br>
       - Manifest mirror and repo sync steps already DONE.<br> 
 W23.2 YJY/Continue to build the source code and sdk.<br>
