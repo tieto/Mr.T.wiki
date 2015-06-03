@@ -1,3 +1,5 @@
+W23.3 WAB/Changed one simpler solution to setup git server based on existed git hub, later will share HowTo guide.<br>
+
 W23.2 ZJP/Continue to build SDK.<br>
 W23.2 WAB/Continue to setup git server<br>
       - Manifest mirror and repo sync steps already DONE.<br> 
