@@ -14,4 +14,7 @@ AndroidAnnoations reference:
 <br>http://androidannotations.org/</br>
 <br>https://github.com/excilys/androidannotations/wiki/AvailableAnnotations</br>
 
+Please read Target page to know what we want to achieve.<br>
+
+Please read other pages to know what we have done or on going.<br>
 
