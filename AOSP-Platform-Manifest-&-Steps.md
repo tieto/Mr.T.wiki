@@ -3,7 +3,7 @@
 repo init -u git@github.com:boworking/platform_manifest.git -b  rampup_dev_5.0.2.r3 <br>
 repo sync <br>
 
-//build image
+//build image<br>
 source build/envsetup.sh <br>
 lunch aosp_hammerhead-userdebug<br>
 make -j12<br>
