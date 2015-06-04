@@ -1,4 +1,4 @@
-**APSP Platform Manifest comes out and please use it for ramp dev.**
+**APSP Platform Manifest comes out and please use it for ramp-up dev.**
 //fetch code<br>
 repo init -u git@github.com:boworking/platform_manifest.git -b  rampup_dev_5.0.2.r3 <br>
 repo sync <br>
@@ -20,7 +20,7 @@ git push github HEAD:rampup_dev_5.0.2.r3_base<br>
 
 FYI.<br>
 rampup_dev_5.0.2.r3 is the branch on platform manifest project for rampup.<br>
-rampup_dev_5.0.2.r3_base is the branch on platform frameworks base project for ramup.<br>
+rampup_dev_5.0.2.r3_base is the branch on platform frameworks base project for rampup.<br>
 github here defined AS https://github.com/boworking/platform_frameworks_base (fetch/Push)<br>
 
-Note: frameworks/base is the current path where to update code and if you should update code on other paths, <br>please following the **HowTo-Setup-Ramup-Git-Server guide** to modify the platform manifest. Feel fee to ask me if any help.<br>
+Note: frameworks/base is the current path where to update code and if you should update code on other paths, <br>please following the **[HowTo-setup-ramp-up-Git-Server-Guilde](https://docs.google.com/presentation/d/161PvszSXbaUBBxTQqRVDLd9gCzB3gVcZKASrta-6Lqo/edit#slide=id.g58d39dc01_0_43)** to modify the platform manifest. Feel fee to ask me if any help.<br>
