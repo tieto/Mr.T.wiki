@@ -1,4 +1,6 @@
-W23.2 ZJP/Continue to build SDK and solve some generated problems when compiling.<br>
+W23.4 WAB/AOSP Git server comes out and share howto doc to team. Start to build image.
+
+W23.3 ZJP/Continue to build SDK and solve some generated problems when compiling.<br>
 W23.3 WAB/Changed one simpler solution to setup git server based on existed git hub, later will share HowTo guide.<br>
 
 W23.2 ZJP/Continue to build SDK.<br>
