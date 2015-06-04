@@ -1,7 +1,7 @@
 **AOSP Platform Manifest comes out and please use it for ramp-up dev.**<br>
 //fetch code<br>
 repo init -u git@github.com:boworking/platform_manifest.git -b  rampup_dev_5.0.2.r3 <br>
-repo sync <br>
+repo sync -c <br>
 
 //build image<br>
 source build/envsetup.sh <br>
