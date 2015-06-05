@@ -1,3 +1,5 @@
+W23.5 WAB/- One day leave.<br>
+
 W23.4 WAB/AOSP Git server comes out and share howto doc to team. Start to build image and comb code structure.<br>
 W23.4 YJY/build SDK, solve the problem of "java.lang.UnSupportedClassVersionError"
 
