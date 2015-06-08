@@ -1,4 +1,5 @@
 **Note: All configuration based on  development/ide/eclipse/.classpath.<br>**
+https://source.android.com/source/using-eclipse.html <br>
 
 Step 1) Copy development/ide/eclipse/.classpath to ROOT folder.<br>
 
