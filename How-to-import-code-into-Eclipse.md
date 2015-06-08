@@ -1,6 +1,6 @@
 **Note: All configuration based on  development/ide/eclipse/.classpath.<br>**
 
-Step 1) copy development/ide/eclipse/.classpath to ROOT folder.<br>
+Step 1) Copy development/ide/eclipse/.classpath to ROOT folder.<br>
 
 Setp 2) Using eclipse to New ->java project and uncheck "use user default location" and browse your code ROOT folder.<br>
 
