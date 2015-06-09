@@ -1,4 +1,5 @@
-W24.1 WAB／Comb code structure and basic knowledge - binder.<br>  
+W24.2 WAB／Continue to W24.1 and setup env for custom project. <br>  
+W24.1 WAB／Comb code structure and basic knowledge. <br>  
 
 W23.5 WAB/- One day leave.<br>
 W23.5 ZJP/Learn audio in Android<br>
