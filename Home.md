@@ -18,3 +18,5 @@ Please read Target page to know what we want to achieve.<br>
 
 Please read other pages to know what we have done or on going.<br>
 
+error: The requested URL returned error: 403 while accessing https://github.com/boworking/platform_frameworks_base/info/refs
+fatal: HTTP request failed
